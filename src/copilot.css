@@ -1,0 +1,122 @@
+#axon-synapse-copilot {
+	max-width: 960px;
+}
+
+#axon-synapse-copilot .components-notice {
+	margin: 0 0 16px;
+}
+
+#axon-synapse-copilot .components-tab-panel__tab-content {
+	padding-top: 16px;
+}
+
+/* El azul de los botones de WordPress no llega a 4,5:1 sobre el gris del admin. */
+#axon-synapse-copilot .components-tab-panel__tabs-item:hover,
+#axon-synapse-copilot .components-button.is-tertiary:not(.is-destructive):not(:disabled),
+#axon-synapse-copilot .components-button.is-link:not(.is-destructive):not(:disabled) {
+	color: #135e96;
+}
+
+#axon-synapse-copilot .components-base-control__help {
+	color: #50575e;
+}
+
+.axon-synapse-bar,
+.axon-synapse-bar__actions,
+.axon-synapse-inline {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px 16px;
+}
+
+.axon-synapse-bar {
+	justify-content: space-between;
+}
+
+.axon-synapse-inline {
+	align-items: flex-end;
+}
+
+.axon-synapse-list {
+	margin: 16px 0;
+	padding: 0;
+	list-style: none;
+	border-top: 1px solid #dcdcde;
+}
+
+.axon-synapse-list:focus:not(:focus-visible) {
+	outline: none;
+}
+
+.axon-synapse-row {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 4px 12px;
+	margin: 0;
+	padding: 10px 0;
+	border-bottom: 1px solid #dcdcde;
+}
+
+.axon-synapse-row__rank {
+	flex: 0 0 24px;
+	text-align: center;
+	color: #50575e;
+}
+
+.axon-synapse-row__text {
+	flex: 1 1 260px;
+	min-width: 0;
+}
+
+.axon-synapse-row__text > * {
+	display: block;
+	overflow-wrap: anywhere;
+}
+
+.axon-synapse-row__text > span {
+	color: #50575e;
+	font-size: 12px;
+}
+
+.axon-synapse-form {
+	display: grid;
+	gap: 16px;
+	justify-items: start;
+	max-width: 560px;
+}
+
+.axon-synapse-form > .components-base-control {
+	width: 100%;
+}
+
+.axon-synapse-dialog {
+	width: 520px;
+	max-width: 100%;
+}
+
+.axon-synapse-dialog .components-base-control,
+.axon-synapse-dialog .components-radio-control,
+.axon-synapse-dialog .components-notice {
+	margin: 0 0 16px;
+}
+
+.axon-synapse-dialog__actions {
+	display: flex;
+	justify-content: flex-end;
+	gap: 8px;
+}
+
+.axon-synapse-ideas {
+	margin: 0 0 16px;
+}
+
+.axon-synapse-ideas li {
+	display: flex;
+	justify-content: space-between;
+	gap: 12px;
+	margin: 0;
+	padding: 6px 0;
+	border-bottom: 1px solid #dcdcde;
+}

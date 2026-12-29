@@ -1,0 +1,49 @@
+#axon-synapse-classic .button svg {
+	height: 18px;
+	margin: 0 4px 0 -2px;
+	vertical-align: middle;
+	width: 18px;
+}
+
+.axon-synapse-classic {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	bottom: 20px;
+	box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15);
+	box-sizing: border-box;
+	max-height: min(70vh, 640px);
+	overflow-y: auto;
+	position: fixed;
+	right: 20px;
+	width: 300px;
+	z-index: 9980;
+}
+
+.axon-synapse-classic:focus {
+	outline: 2px solid var(--wp-admin-theme-color, #2271b1);
+}
+
+.axon-synapse-classic__header {
+	align-items: center;
+	background: #fff;
+	display: flex;
+	gap: 8px;
+	padding: 8px 8px 8px 16px;
+	position: sticky;
+	top: 0;
+	z-index: 1;
+}
+
+.axon-synapse-classic__header strong {
+	flex: 1;
+}
+
+@media (max-width: 782px) {
+
+	.axon-synapse-classic {
+		bottom: 0;
+		max-height: 50vh;
+		right: 0;
+		width: 100%;
+	}
+}
